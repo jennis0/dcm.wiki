@@ -19,3 +19,12 @@ Additionally, the search box allows you to filter items by name. This still has 
 
 #### Find Duplicates
 The 'Find Duplicates' button is a special type of group that looks for items with identical names. Only items which actually have a duplicate are displayed when this option is selected
+
+## Individual Items
+If the 'Add Item Toggle' option is selected in the Core DCM options, you will get an extra header button on all item sheets that can enable/disable an item directly.
+
+<img src="https://github.com/user-attachments/assets/27ab8c0b-fc04-4eb0-8a8a-f3ca0af1031c" width=300 />
+
+This will show as an eye if the item is selected or a crossed eye if the source is available but the item is not selected, clicking on it will toggle between states. 
+
+If the item's source is not a configured source for DCM, then an 'X' will appear instead and clicking it will open the Source Configuration menu
