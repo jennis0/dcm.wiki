@@ -24,7 +24,7 @@ This is a simple alphabetical index of Species/Races (Name will be set correctly
 
 ### Backgrounds
 A page per background and when the Modern Rules are used it will create an overview table with each Backgrounds relevant ability scores and Feat
-<img src="https://github.com/user-attachments/assets/65a93e99-576c-49d9-ac5d-be588e843387" height=500" />
+<img src="https://github.com/user-attachments/assets/65a93e99-576c-49d9-ac5d-be588e843387" height=500 />
 
 ### Feats
 Index by feat type and a A-Z page of feats for each type
