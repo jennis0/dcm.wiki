@@ -23,3 +23,6 @@ The Apply Management toggle sets whether DCM takes control of this item type. If
 Each compendium of the selected item type is displayed, grouped by source module. To set a source as included, ensure you toggle the checkbox to enabled.
 
 Once you've configured your sources, you can manage your content on a per-item basis from the main Configuration window.
+
+> [!Important]
+> Remember that DCM only filters content - it doesn't act as a source, so if a compendium isn't set as a source for the core D&D Compendium Browser then no items from it will appear in the brower, regardless of their status in DCM. 
