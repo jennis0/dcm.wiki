@@ -9,6 +9,9 @@ Each tab in the Content Configuration window shows all available items of that t
 > [!Warning]
 > If no items are present, make sure you've configured at least some sources for that item type!
 
+<img src="https://github.com/user-attachments/assets/940ac466-cd42-4ae3-85a7-fbdd13ab4ac0" width=500 />
+
+
 #### Groupings and Searchings
 To reduce the time it takes to manage your items, DCM provides some simple grouping and filtering capabilities. All item types can be grouped by module nad source compendium, and some item types have additional groupings. These groups can be applied in any combination. In the grouped item display, each group has a 'Select All' checkbox which can be used to toggle all items in that group.
 
