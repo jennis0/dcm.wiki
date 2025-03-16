@@ -2,7 +2,10 @@ Once you've selected your content, it's just a couple of extra clicks to create 
 
 To create a new set of handbook journals, go to the Compendium Sidebar and click the 'Create Player Option Journals' icon next to the 'Configure Player Content' button. This will let you choose exactly what content you want and will be generated in the folder specified. Note that there's nothing special baout these journals, so they can be freely modified after creation.
 
-<img src="https://github.com/user-attachments/assets/478d2f0b-93c7-43f7-9900-6deb658f1329" height=600/>
+<img src="https://github.com/user-attachments/assets/505c2c44-cc09-4874-8d19-fc4ab7de1bba" width=300 />
+
+
+<img src="https://github.com/user-attachments/assets/478d2f0b-93c7-43f7-9900-6deb658f1329" width=300/>
 
 ## Content
 There are currently 5 types of journals available:
