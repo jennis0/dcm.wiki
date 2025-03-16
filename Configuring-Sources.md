@@ -10,6 +10,9 @@ The main ways to open the Source Configuration window are:
 * Open it from the 'Configure Sources' button on the main DCM configuration page under the Foundry settings menu
 * Open it from the 'Configure Player Content' window, by selecting the cog icon in the top left corner.
 
+<img src="https://github.com/user-attachments/assets/6bfa2e46-cc9b-4cf0-b749-00709a18fefa" width=500 />
+
+
 ### Using the Source Configuration Window
 From here you can choose your options for each type of item you want to manage. There are two main controls.
 
