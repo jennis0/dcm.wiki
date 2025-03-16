@@ -23,7 +23,8 @@ This system isn't just for premium content creators. If you want a class to get 
 This is a simple alphabetical index of Species/Races (Name will be set correctly based on your legacy/modern rules selection) and a page for each species. 
 
 ### Backgrounds
-A page per background and when the Modern Rules are used it will create an overview table with each Backgrounds relevant ability scores and Feat
+A page per background and when the Modern Rules are used it will create an overview table with each Backgrounds relevant ability scores and Feat.
+
 <img src="https://github.com/user-attachments/assets/65a93e99-576c-49d9-ac5d-be588e843387" height=500 />
 
 ### Feats
