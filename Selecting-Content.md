@@ -12,9 +12,6 @@ Each tab in the Content Configuration window shows all available items of that t
 #### Groupings and Searchings
 To reduce the time it takes to manage your items, DCM provides some simple grouping and filtering capabilities. All item types can be grouped by module nad source compendium, and some item types have additional groupings. These groups can be applied in any combination. In the grouped item display, each group has a 'Select All' checkbox which can be used to toggle all items in that group.
 
-## Spells and Spell Lists
-Spells are a little bit special in D&D5e, as there is a 2nd layer of management via Spell Lists, which determine 
-
 Additionally, the search box allows you to filter items by name. This still has all groupings applied and any Select All operations will only affect the items selected by the search.
 
 #### Find Duplicates
