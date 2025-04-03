@@ -6,10 +6,7 @@ To create a new set of handbook journals, go to the Compendium Sidebar and click
 
 This will let you choose exactly what content you want and will be generated in the folder specified. Note that there's nothing special baout these journals, so they can be freely modified after creation.
 
-
-
-
-<img src="https://github.com/user-attachments/assets/478d2f0b-93c7-43f7-9900-6deb658f1329" width=300/>
+<img src="https://github.com/user-attachments/assets/94b92658-de1a-4eda-9de2-72fe8bedc9aa" width=300/>
 
 ## Content
 There are currently 5 types of journals available:
