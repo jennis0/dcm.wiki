@@ -20,7 +20,8 @@ For those who own premium content such as the 2024 Players Handbook in Foundry, 
 #### Making Your Own Custom Class Pages
 This system isn't just for premium content creators. If you want a class to get a custom page, then make a class page reference the same class item (it must be the exact same item, not just the same class name) and put it in a Compendium, it will then be picked up the next time you re-run the Player Handbook generation.
 
-> [!Note] Duplicate Class Pages
+> *Duplicate Class Pages*
+>
 > Unfortunately, if there is more than one page registered for a class, you'll get whichever page comes from the last compendium indexed during the process (likely the one most recently created). If there's a strong desire for more configuration than this - file a Feature Request!
 
 ### Species/Races
@@ -37,8 +38,25 @@ Index by feat type and a A-Z page of feats for each type
 ### Spells
 This Journal contains a single big spell page with all available spells, this can be sorted alphabetically, by level, or by spell school.
 
-## Updating Your Handbook
-If you want to update your handbooks, simply rerun the dialog and leave the folder title the same. 
+## Adding More Custom Pages
 
-> [!Warning] Overwriting Changes
-> If you have modified your journals, make sure you either generate updates in a new folder, or move your modified journals into a noew folder before regenerating, otherwise your changes will be lost
+By default, the pages of you player handbooks will be generated from the descriptions of each item in Foundry. However, if you want to go the extra mile, or want to take advantage of the more attratctive layouts that often come with more premium content then DCM lets you do that to. In addition to the Class and Subclass custom pages refernced above, you can add manually curated pages using the set of 'override' journals:
+- Class
+- Subclass
+- Background
+- Species
+
+If you put a page in the corresponding journal with a matching name or ID or UUID to an item then this page will be used instead of the description - but only if an item is selected as available. This means you can create a full set of custom items in your compendiums, then generate a high quality handbook with only the ones you want available.
+
+Note that these are resolved in order of specificity - first on matching UUID, then matching ID, then matching name.
+
+> *Name Matching Process*
+>
+> Matching is case insensitive and when using an item ID rather than UUID you should only include the final part (e.g. for the SRD acolyte the correct ID to use would be "IgJkSnLiLJOWH7eK", not "Item.IgJkSnLiLJOWH7eK". In general it's easier to use names, only use IDs if you not to explcitly deconflict between identically named items
+
+## Updating Your Handbook
+If you want to update your handbooks, simply rerun the dialog and leave the folder title the same.
+
+> [!Warning]
+> Overwriting Changes If you have modified your journals, make sure you either generate updates in a new folder, or move your modified journals into a noew > folder before regenerating, otherwise your changes will be lost. If you do want to include modifications it's generally a good idea to put this in your 
+> override journals!
