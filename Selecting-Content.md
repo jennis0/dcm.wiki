@@ -9,7 +9,7 @@ Each tab in the Content Configuration window shows all available items of that t
 > [!Warning]
 > If no items are present, make sure you've configured at least some sources for that item type!
 
-<img src="https://github.com/user-attachments/assets/940ac466-cd42-4ae3-85a7-fbdd13ab4ac0" width=500 />
+<img src="https://github.com/user-attachments/assets/a5b46437-25a5-4e38-9f96-a04d07cbecbf" width=500 />
 
 
 #### Groupings and Searchings
