@@ -17,8 +17,8 @@ To reduce the time it takes to manage your items, DCM provides some simple group
 
 Additionally, the search box allows you to filter items by name. This still has all groupings applied and any Select All operations will only affect the items selected by the search.
 
-#### Find Duplicates
-The 'Find Duplicates' button is a special type of group that looks for items with identical names. Only items which actually have a duplicate are displayed when this option is selected
+### Unique and Duplicate Filters
+These are set of independent filters which find only 'unique' and 'duplicate' items respectively. Groupings are unaffected, but you can perform some quite powerful selections using these.
 
 ## Individual Items
 If the 'Add Item Toggle' option is selected in the Core DCM options, you will get an extra header button on all item sheets that can enable/disable an item directly.
